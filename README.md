@@ -2,11 +2,7 @@
 
 **An open-source AI agent skill for marketing.** It teaches your AI assistant to audit websites and landing pages, write marketing plans, plan social media content and run paid ads (Meta, Google, TikTok) using 10 proven marketing frameworks and 15 performance-marketing metrics (ROAS, CAC, LTV, CPM, attribution, Conversions API, MMM).
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Agent Skills](https://img.shields.io/badge/format-SKILL.md-orange.svg)](https://agentskills.io)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-supported-8A63D2)
-![Codex](https://img.shields.io/badge/OpenAI%20Codex-supported-10A37F)
-![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-supported-4285F4)
+MIT licensed · SKILL.md format · Works with Claude Code, OpenAI Codex and Gemini CLI
 
 **Install in one line (Claude Code):**
 

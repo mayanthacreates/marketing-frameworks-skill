@@ -1,7 +1,7 @@
 {
   "name": "marketing-frameworks",
   "description": "Marketing frameworks, paid ads metrics and playbooks for websites, marketing plans, social media and paid ads.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": {
     "name": "mayanthacreates"
   },
@@ -20,7 +20,6 @@
   ],
   "displayName": "Marketing Frameworks",
   "homepage": "https://github.com/mayanthacreates/marketing-frameworks-skill",
-  "icon": "./assets/icon.png",
   "documentationUrl": "https://github.com/mayanthacreates/marketing-frameworks-skill#readme",
   "supportUrl": "https://github.com/mayanthacreates/marketing-frameworks-skill/issues",
   "privacyPolicyUrl": "https://github.com/mayanthacreates/marketing-frameworks-skill/blob/main/PRIVACY.md"
